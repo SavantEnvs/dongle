@@ -1,0 +1,9 @@
+project: savantenvs/dongle
+target: dongle_keypair
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dongle_keypair/testsuite
+cmds:
+  - cmd: /mayhem/dongle_keypair
+    libfuzzer: true
+    timeout: 10

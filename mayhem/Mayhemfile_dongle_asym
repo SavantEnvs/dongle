@@ -1,0 +1,9 @@
+project: savantenvs/dongle
+target: dongle_asym
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dongle_asym/testsuite
+cmds:
+  - cmd: /mayhem/dongle_asym
+    libfuzzer: true
+    timeout: 10

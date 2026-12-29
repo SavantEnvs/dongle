@@ -1,0 +1,9 @@
+project: savantenvs/dongle
+target: dongle_stream
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dongle_stream/testsuite
+cmds:
+  - cmd: /mayhem/dongle_stream
+    libfuzzer: true
+    timeout: 10
